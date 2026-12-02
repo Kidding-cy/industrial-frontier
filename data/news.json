@@ -1,13 +1,30 @@
 {
-  "updated_at": "2026-12-01T16:05:44Z",
+  "updated_at": "2026-12-02T21:37:35Z",
   "articles": [
     {
-      "title": "The impact and spatial effects of the intelligent economy on tourism green transformation in China: Evidence from chinese cities",
-      "summary": "The impact and spatial effects of the intelligent economy on tourism green transformation in China: Evidence from chinese cities Nature",
-      "source": "Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BRU4tcS1lNGp2OW9uM2lLa1BrZ3Q0Ymw0QjUyeC1McWxSaElIa0FPM3lNMFpodmMtVURETW50bkpmalBYamtIbzVQbHdnMzlrU2k4bVU3VHpYV19hblBn?oc=5",
+      "title": "ATS, KCF Partner on Predictive Maintenance Services",
+      "summary": "ATS, KCF Partner on Predictive Maintenance Services Advanced Manufacturing",
+      "source": "Advanced Manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNklXYUlRNERQalgwdVpndHNmSFdMdkZ1ZDcteTRVTU8xMHVsRlFZTGdTVFY2Z0NlZ08wOFVfM0E5MS15ck1VaWNFRFhRRUp4VmFGZEZRV0ZSV21MRHVZN3IxVjM2dDVOLUpKYWwtUGJQX19YbGhhNVp2S0xSWVJLUnhvUVVHMl9vTlpkWDY4eEFSQ0NacHdQQ1d1bVhOM01WRWR1SEVCRkdlQzRHakpWYWp2NXdxVmJaMWF1Z2xkOUtNVnk4YUh1Y2pBT3Y4UjJrNUcyb29vNjdlSjRFcWpOVjNB?oc=5",
+      "category": "设备监测",
+      "date": "2026-12-02T19:44:00+00:00",
+      "image": "assets/monitor.svg",
+      "opportunity": "可探索单类设备的异常预警、维护工单和月费服务。",
+      "image_alt": "新闻来源图片或设备监测类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "Piramal Pharma Solutions to Expand API Manufacturing Capacity at its Digwal, India Facility",
+      "summary": "Piramal Pharma Solutions to Expand API Manufacturing Capacity at its Digwal, India Facility ACROFAN USA",
+      "source": "ACROFAN USA",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TdXlwcWRPMFNXMzZFQ2Z1YWxYdzZoSHF6amk3YXF5UkNwLV90RHZydVBmTkV0eEIyNnd2Rmw4WTliYk9NTExocmFIWmlFTVFvelZUS3lmLVBpYkZR?oc=5",
       "category": "能源与效率",
-      "date": "2026-12-01T15:43:51+00:00",
+      "date": "2026-12-02T18:21:21+00:00",
       "image": "assets/energy.svg",
       "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
       "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
@@ -19,15 +36,117 @@
       }
     },
     {
-      "title": "Nvidia, Others Unveil Plans for AI Factory Build-Out in Israel",
-      "summary": "Nvidia, Others Unveil Plans for AI Factory Build-Out in Israel Manufacturing.net",
-      "source": "Manufacturing.net",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLUpLVm5oXzljN2laQ0lJTkJyVDBMV2J2QUxtNXR1Uk5ZRWVoZWEtZGEwbWs0NlhGWTNHb0haN3FIOGtCV2dmX2d4RDFWZzJDNzNGS0tpMF9ReXhEX21XcEJnQWx6a1pXTHd2dXVua2Fuei1SeE5YWWNLRG90Vk5LYmtJZkVtNG5VRVhoRk13azhCN09ObGFtWF9yeF9tUG00LTk1dWNmNkJBYTZWUTNMRVdjM3ppbmYtTmlETWFCS3ZhZmpReDU4?oc=5",
+      "title": "How to maintain coasters and attractions: predictive tech, AI & future inspection methods",
+      "summary": "How to maintain coasters and attractions: predictive tech, AI & future inspection methods blooloop",
+      "source": "blooloop",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03cXN3TU9sWG1DTTlGM2RGRk00eFRNemhqYjNFbElZSVEyYW5tNEpZZjVxYjdHZU5NX0VQcGV5a3hDVFJTN1FHY2s3TThzZTQzX3hXcW1JM1haMWxPZVJjTXJZVGtBZXJxSTdj?oc=5",
+      "category": "设备监测",
+      "date": "2026-12-02T13:07:31+00:00",
+      "image": "assets/monitor.svg",
+      "opportunity": "可探索单类设备的异常预警、维护工单和月费服务。",
+      "image_alt": "新闻来源图片或设备监测类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "Flexxbotics Introduces Industrial AI for Prescriptive Manufacturing Optimization",
+      "summary": "Flexxbotics Introduces Industrial AI for Prescriptive Manufacturing Optimization Metrology and Quality News",
+      "source": "Metrology and Quality News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFhaSUlLOE1hdVlZQlptcDV3UERRanBidk9aXzBaLWM1cUxlaEdyQXJ0WDg3S050ZTljckNIbjlxUmlJOTlfMHJqM3M2MEZjM0NfbVFxOEJKUlpKNDhTMUZZalVPOVNicmIzRzJFa0xQTDdGdG1fSjl6cGNZeF9iSlFsNTNQcHdQNGxYTUI5Sm1sWlpWRVhZcTFRbkRWRVZHWXYyNTdsWQ?oc=5",
       "category": "工业 AI",
-      "date": "2026-12-01T15:17:11+00:00",
+      "date": "2026-12-02T06:00:53+00:00",
       "image": "assets/ai.svg",
       "opportunity": "可从有明确 ROI 的单点 AI 工作流试点切入。",
       "image_alt": "新闻来源图片或工业 AI类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "Manufacturing Investment Is Reshaping the Future of Industrial Metrology",
+      "summary": "Manufacturing Investment Is Reshaping the Future of Industrial Metrology Metrology and Quality News",
+      "source": "Metrology and Quality News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1E4dGlHRExlUE9aNGxMX0ZYeUtUcWNSakV4c3lKeWJEYVVzNUIwX1l3N3JUYzh4ODZpOHNjR1E4RmJXLUJXRG9kX09FZEMyRExteURPd2dXdllFc1lQZ000X0hWNGl3NnctekpaTUhZOEh3SUM2WXRLSkdfVGRZeF8ycDF0NllOSjhzVGkwakF0cmFjQWhZYVNNWHk?oc=5",
+      "category": "机器人",
+      "date": "2026-12-02T06:00:44+00:00",
+      "image": "assets/robot.svg",
+      "opportunity": "可探索软件集成、视觉检测或维护服务，而非自研机器人。",
+      "image_alt": "新闻来源图片或机器人类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "Humanoid Robots Expand in Semiconductor Manufacturing",
+      "summary": "Humanoid Robots Expand in Semiconductor Manufacturing Engineering.com",
+      "source": "Engineering.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQzN2QXpaZXhzN1FjWEJWN2JnU21NSGRIcVNMS0lsNkV3MTl3M0poaWczXzhTa1pEaW1LUkdIdERnOVBYcC12bFRNWFcxZHctOXl4QVVadnhyTGJ4c05HYVhld2hiZ3pDMFFwMjdzTG9sc1RNNnBsVDBXM1owdEY5WU1pVVFuSG5DSVE?oc=5",
+      "category": "机器人",
+      "date": "2026-12-01T22:35:05+00:00",
+      "image": "assets/robot.svg",
+      "opportunity": "可探索软件集成、视觉检测或维护服务，而非自研机器人。",
+      "image_alt": "新闻来源图片或机器人类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "AI is Driving New Industrial Infrastructure for the Factory of Tomorrow",
+      "summary": "AI is Driving New Industrial Infrastructure for the Factory of Tomorrow Embedded Computing Design",
+      "source": "Embedded Computing Design",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQLWZELUtkVm1OTG1JMG9aZGdWdWFiY2VnUGNYNDhFQ3hmVDZKSVNMakJzTkNmZHFfVElRSl9GTGFkUmNjVWtYY19HRXlFY09nUEZ4NWs5eUdrbjRzaWU3QmlqTEpvSUowVFBrQTZPd29JVUJwNmZsN01ybmFucWJ2MWVKUTd1UHBSR0NmUGdwS2xJNWhfUnZwMFZVcEZBQy14UkQyZjVMQU41V0ttejY2ZGFhT3h5OU1weXRrb1FHa2s3Ql9ZY0RGRnM5VHI?oc=5",
+      "category": "工业 AI",
+      "date": "2026-12-01T19:08:49+00:00",
+      "image": "assets/ai.svg",
+      "opportunity": "可从有明确 ROI 的单点 AI 工作流试点切入。",
+      "image_alt": "新闻来源图片或工业 AI类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "BESS Cooling Market Size, Share & Forecast to 2032",
+      "summary": "BESS Cooling Market Size, Share & Forecast to 2032 MarketsandMarkets",
+      "source": "MarketsandMarkets",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaV9kdzh3clVGT3AxM3JhWTR3aVVCVUxRYzh5V0JMWkwtbS1hUUtTUEVtaHdOdTJQaktLS1RQWUxKcVJmTk53SkRaOVQ0TjYxdVdUQ1pFYnh0YWxLZ0pmMG9XZk5JQ2I1RlNLYk5NUUZZMmJOcnJoLUtVYlozLW16R0RXeU16WHRJc0E?oc=5",
+      "category": "能源与效率",
+      "date": "2026-12-01T18:34:49+00:00",
+      "image": "assets/energy.svg",
+      "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
+      "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "Airflow Measurement Devices Market Forecast to 2035, Driven by HVAC Efficiency and Industrial Automation",
+      "summary": "Airflow Measurement Devices Market Forecast to 2035, Driven by HVAC Efficiency and Industrial Automation IndexBox",
+      "source": "IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQODdxU1hTdi1SRHF5Vk5yWFhUbXkweTBxdFpOeWpvdDFxcWlySU4tVzYtOC0wZExQTElyMmRIUVJyN1JGZURzRzlTSVRRSWZsSGQ2UTVlblJLM216QzFhSVlZZWR4SElhTER5ZE1uZUh3dHFDTXQ5bjZBamwyWE5wVkIyd3JMUGNPQ2tsbTdDbWg3UXJFd281c3RaNl8zempEYVpWUGJXTWdYRm43anhCajlrSElrTVhFaW1RMnJ3M01mWmJMLTBuZ0ZyOFhKQQ?oc=5",
+      "category": "能源与效率",
+      "date": "2026-12-01T15:41:05+00:00",
+      "image": "assets/energy.svg",
+      "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
+      "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
       "analysis": {
         "pain": "根据原文核实客户实际痛点，需进一步访谈",
         "entry": "从可量化的单场景试点切入，验证需求",
@@ -53,6 +172,57 @@
       }
     },
     {
+      "title": "Food & Beverage Processing Equipment Market to Reach US$ 108.9 Bn by 2031 as Automation and Energy Efficiency Gain Ground: Wissen Research",
+      "summary": "Food & Beverage Processing Equipment Market to Reach US$ 108.9 Bn by 2031 as Automation and Energy Efficiency Gain Ground: Wissen Research PR Newswire",
+      "source": "PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOcUE3WkhmenR3aWdrM2FlNzdHaTYzTXZIUFdvRlV4VGdmZEVUdnMxemRSbWduWHI3V2dHU19SdzJ6dzBsb0JjWFNoQVliaVRMcHcya3lkU3k1ejdKejJXMmZIVzFNdG1UUVNEdl9zY19CV2RiQktmOVduLUtYUC1PYm90SHJZMThtNUF5VjMtQUVCMjNTcHZDWDcteWZNZWlpUlR1Vk1VZWJ1OWRSRE9JWFV5alltZU4zblloajFEN0pxVlRWZmFzSWhkUVBxTV9uQkVDQ09XcjAzamdDNnBqY3d0b1dGc1d4bnh1cFU3NjlfNnlORHNqdkc1T0NCR2N3TDhqLVZUcEdsYTFTZEpobnktd2RNZ0p5LURJ?oc=5",
+      "category": "能源与效率",
+      "date": "2026-12-01T15:01:00+00:00",
+      "image": "assets/energy.svg",
+      "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
+      "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "Unicorn startups in Germany (Dec, 2026)",
+      "summary": "Unicorn startups in Germany (Dec, 2026) Tracxn",
+      "source": "Tracxn",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ2RmT1M2NWl3NW9Da2pCcDl4ZUw1RmFZbmVlRTdaQXRGRVlydmJTNnRzcF9TRnJLUXRfbXFqT0FUbTF3WjFLdzRvbjhXbThfcTE0M01zdk9UR1NQSDJXdGR5dWxVSGdvRjl0Z200akpHSVZSOFFoaV9OT2lBUUgwX0tQTEk2em5hZnpFM2JFLTlWWlV1UmE0R21RNA?oc=5",
+      "category": "创业信号",
+      "date": "2026-12-01T14:30:37+00:00",
+      "image": "assets/startup.svg",
+      "opportunity": "关注其首批客户、收费模式及部署成本，而不只看融资新闻。",
+      "image_alt": "新闻来源图片或创业信号类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "Automation is Shaping the Future of American Manufacturing",
+      "summary": "Automation is Shaping the Future of American Manufacturing Mobility Engineering Technology",
+      "source": "Mobility Engineering Technology",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYXNsYlFSTmJBMWMzODF5bWpXaFJSVldMX0ZobEROOU9UQlNxY1lMZHhZdllBeFJkWlVGMEtaVloxdUl4TE5IbXo5YXNPelBkU2hQN2xvNXJpOWlzWVNUR1I2WjJad2RsOGRRRV9rN1c0WjBNY1BnTkdqUXNBMjFYRTBtZXFZb0d0eGNPRmc2dGxVU3RMdGxmdzM1MlJzUGtKV1pGSTJZd2JLcTZuTG1qcER1UEZPVmRjczZHSDZIeHlmOW5jR3g2bzRR?oc=5",
+      "category": "机器人",
+      "date": "2026-12-01T12:00:00+00:00",
+      "image": "assets/robot.svg",
+      "opportunity": "可探索软件集成、视觉检测或维护服务，而非自研机器人。",
+      "image_alt": "新闻来源图片或机器人类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
       "title": "NVIDIA Expands Industrial AI Across US Factories and Supply Chains",
       "summary": "NVIDIA Expands Industrial AI Across US Factories and Supply Chains Unite.AI",
       "source": "Unite.AI",
@@ -70,15 +240,15 @@
       }
     },
     {
-      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "summary": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies NVIDIA Blog",
-      "source": "NVIDIA Blog",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ObjhNVmlvTXdka2E2dFAtdkxDWDhHSklveVdDcTBKRVZNeENuV2Z0ZWRMbkFvcGYyaHpGbGc0eXV3QWw2RUJQZFBEWHR0dFE0b3cwcjgwcDBZZWUweUJPdmhLeG9JOWNRUURPQWRQYUZNeUZfZjVOenl3?oc=5",
-      "category": "机器人",
-      "date": "2026-12-01T10:07:30+00:00",
-      "image": "assets/robot.svg",
-      "opportunity": "可探索软件集成、视觉检测或维护服务，而非自研机器人。",
-      "image_alt": "新闻来源图片或机器人类别备用插画（非新闻现场照片）",
+      "title": "Machine Condition Monitoring Market Forecast to 2035: Predictive Maintenance Demand Drives Expansion",
+      "summary": "Machine Condition Monitoring Market Forecast to 2035: Predictive Maintenance Demand Drives Expansion IndexBox",
+      "source": "IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWEFDMUwzNHFCVEhJcXBpei1HYXJ5UGtCTDR3Q0FSYy10QkdSRUdzdE14MmtjdHA4S3d0akRzSzNiRHFwS3lSekdlcW1wT005WXNIYWVHOExxc3J4VGo2OHM4ZHdhY1Bmd04xN3BvVVlzMDg5RGNBZldIVTd6eHE0MURzczNicE1rZllMZVdVUDlwR3M2RUdWY1FVMGJJZEw4ZENJMzVLX0N4U0NDcHlmUTI2am02azhWUEp1Qlhwa2RLSmZiTThRaQ?oc=5",
+      "category": "设备监测",
+      "date": "2026-12-01T10:21:04+00:00",
+      "image": "assets/monitor.svg",
+      "opportunity": "可探索单类设备的异常预警、维护工单和月费服务。",
+      "image_alt": "新闻来源图片或设备监测类别备用插画（非新闻现场照片）",
       "analysis": {
         "pain": "根据原文核实客户实际痛点，需进一步访谈",
         "entry": "从可量化的单场景试点切入，验证需求",
@@ -87,15 +257,15 @@
       }
     },
     {
-      "title": "Which Robotics Solutions Are Suitable for Electronics Manufacturing",
-      "summary": "Which Robotics Solutions Are Suitable for Electronics Manufacturing All-About-Industries",
-      "source": "All-About-Industries",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNG1yUnVSbjU2c3ZSblVwZGt5ekFmT3FDV2dwVTBSZm11ajYyYm1rb3ptcXN6S3p2TVo5MmlPeEgzU0dmMmI0V3UyYkRBSkFiOGRXUGRHN0NwVzVROW5PMW5yMmNTQUdTTk4zdllqMlFhc1FDZUlNUkFHcHptSjFlU3FjSGtmZXpjOEJlbngwdFpackkxVmRIemhETFVmM0VObkN3VGoxQW9oQkk2eTdtRmVMMGFWb2ROc2tiS2J3YjJmYUlhc3lMSFJZNHJGUkpCLWE1V3gyVQ?oc=5",
-      "category": "机器人",
-      "date": "2026-12-01T09:53:44+00:00",
-      "image": "assets/robot.svg",
-      "opportunity": "可探索软件集成、视觉检测或维护服务，而非自研机器人。",
-      "image_alt": "新闻来源图片或机器人类别备用插画（非新闻现场照片）",
+      "title": "Vehicle Health Monitoring Market Size, Forecasts Report 2026-2035",
+      "summary": "Vehicle Health Monitoring Market Size, Forecasts Report 2026-2035 Global Market Insights Inc",
+      "source": "Global Market Insights Inc.",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRUhISE4xb2t5bThQOTRwREctcF80QVRlQ2FRNmRYYW1saVVBVnV6MGt3YTBiT2lOeFdNcDVTOE9ySHNKX3NRYVJxaUpGMWVFdWpYNGpER3RHZlZTU1dVcGJyUFZyTWxpdFI3bWpaeFBiYWlmYjRYd1FCWlV4V2pReTFpWQ?oc=5",
+      "category": "设备监测",
+      "date": "2026-12-01T09:11:41+00:00",
+      "image": "assets/monitor.svg",
+      "opportunity": "可探索单类设备的异常预警、维护工单和月费服务。",
+      "image_alt": "新闻来源图片或设备监测类别备用插画（非新闻现场照片）",
       "analysis": {
         "pain": "根据原文核实客户实际痛点，需进一步访谈",
         "entry": "从可量化的单场景试点切入，验证需求",
@@ -104,15 +274,15 @@
       }
     },
     {
-      "title": "Smart Manufacturing Outlook: USD 1,021.5B Forecast and Top Companies",
-      "summary": "Smart Manufacturing Outlook: USD 1,021.5B Forecast and Top Companies Market.us",
-      "source": "Market.us",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRWhkWlV0eF9JNmpoUzRCUEViZ0RLSnA0aDBqTVNkc285N3VsdklUcFJneHZqUDgwUGpvdmE0bGN6Z3FWa0J2ekRmcTF4RVU5OEhoalpfX0ptQ1VxR2NkRkpwSmJiNDM4RDJMN3EtVkdTOENjR0lTWFhlWDA3MGRSeg?oc=5",
-      "category": "创业信号",
-      "date": "2026-12-01T08:24:57+00:00",
-      "image": "assets/startup.svg",
-      "opportunity": "关注其首批客户、收费模式及部署成本，而不只看融资新闻。",
-      "image_alt": "新闻来源图片或创业信号类别备用插画（非新闻现场照片）",
+      "title": "Beyond graphene: How 2D materials are opening new frontiers in nanotechnology",
+      "summary": "Beyond graphene: How 2D materials are opening new frontiers in nanotechnology Innovation News Network",
+      "source": "Innovation News Network",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObjVCZ0dpc3NLWDNINEJKM2pISjNzV1NXamdtSFEwUGllOFVMZkpBbG1idUpZTnVWY3NBTFd3WlNpeEpLb3UzU0lfZE1XUGRNeVF1VGVzQWZPN3k0ODJ4UUdUTkdmMkJLOVBBVFJxenM1eGd5UlhyeE9BTktEVnNCYzlpNmlFRnNLRmVNbHg0VERZQkRlNzBYUE8yV1RpZDJVTnZUWEFmek4zODZMbUxqaTZWdnBhWTlRWFVyNVln?oc=5",
+      "category": "能源与效率",
+      "date": "2026-12-01T06:24:01+00:00",
+      "image": "assets/energy.svg",
+      "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
+      "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
       "analysis": {
         "pain": "根据原文核实客户实际痛点，需进一步访谈",
         "entry": "从可量化的单场景试点切入，验证需求",
@@ -127,6 +297,23 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYy04T0JkVDVmYUdDanlWZWdtcEtFTzA3OVFvVjJrMDVEMDU2QmRsWFFtaUdKeEFTWjE2eEpMVmdPYjBSQ0R0MHpvTDBaQnY3SWV3SkNMd0NlNXVEUFkwRTZ4R3BtdGhqX0tzTktvTXNUblRzcFhHbDhoeGNYbGR5bWc3cnBVaUpDRHZZMVhOZFUtb3JEajVUTklRWUo?oc=5",
       "category": "机器人",
       "date": "2026-12-01T05:00:00+00:00",
+      "image": "assets/robot.svg",
+      "opportunity": "可探索软件集成、视觉检测或维护服务，而非自研机器人。",
+      "image_alt": "新闻来源图片或机器人类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "DXR, Automating Quality Inspection for Irregular Processes via AI and Robotics [Seoul AI Hub 2027]",
+      "summary": "DXR, Automating Quality Inspection for Irregular Processes via AI and Robotics [Seoul AI Hub 2027] IT조선",
+      "source": "IT조선",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05Z0E2dXVNeldoTTEtektndi1PX2gzeFpabFZoNnBZWVF6LXFiVEczR0RxSlVsZWk3NGlpRTNhUVpTclQ2ckZWRW5JeVZIcjhzQmctX0tPYTJyUWFEQ0RTcmRvT3dabVRYNmx5NHRiVWRwQVpi0gF0QVVfeXFMTTlnQTZ1dU16V2hNMS16S2d2LU9faDN4WlpsVmg2cFlZUXotcWJURzNHRHFKVWxlaTc0aWlFM2FRWlNyVDZyRlZFbkl5VkhyOHNCZy1fS09hMnJRYURDRFNyZG9Pd1ptVFg2bHk0dGJVZHBBWmI?oc=5",
+      "category": "机器人",
+      "date": "2026-11-30T23:40:00+00:00",
       "image": "assets/robot.svg",
       "opportunity": "可探索软件集成、视觉检测或维护服务，而非自研机器人。",
       "image_alt": "新闻来源图片或机器人类别备用插画（非新闻现场照片）",
@@ -212,193 +399,6 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOanZxSElGUzRSTmJpelVScFIyVXU1RHJRNFIwRHk4eThsa2d0NnJIR0hFZVJSVkRSM3I3NVFmcHlMekxvMG5wVjViMGdjdW05V2REOUlNU0RzMVRobjl4bW8yV0ZmdjVUbEJMSk51TC1DX0N6VnkyaVJYTG1iRWUzR3FsZUh3YWpyUk1aQXZ4X3R5bnVKcWRQVGRpdlA?oc=5",
       "category": "能源与效率",
       "date": "2026-11-30T15:39:24+00:00",
-      "image": "assets/energy.svg",
-      "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
-      "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "Your Vertical SaaS Product Is Profitable Today. Can It Survive an AI-Native Competitor in 2027?",
-      "summary": "Your Vertical SaaS Product Is Profitable Today. Can It Survive an AI-Native Competitor in 2027? Security Boulevard",
-      "source": "Security Boulevard",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRjJCUmdncVg1LTRaYjNYbzJiUkt6WGJEamZnUUh5NVdFSWk2YkFuMzFPWmxGR1hub1B0MFF4aGZSdWJJN0pRYzZDazZCUXA2WFNCa2RKd01tMFJsVzlFdnl0SXQzTURleUxWcEdoUk9hVnpudlFyVUFLX24tT2NjcHNCNlVkM2hsV1AtY3p4OGZuLWdoUW51dmdwaWtRM1FYZFdFMENnSUttdXpKcVhXVEtxREVoLUp0MDBqZnRYcHBVclVFU2pHVHkxRUI?oc=5",
-      "category": "创业信号",
-      "date": "2026-11-30T15:04:36+00:00",
-      "image": "assets/startup.svg",
-      "opportunity": "关注其首批客户、收费模式及部署成本，而不只看融资新闻。",
-      "image_alt": "新闻来源图片或创业信号类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "Motor Monitoring Market To 2035: Predictive Maintenance Demand Drives Growth - News and Statistics",
-      "summary": "Motor Monitoring Market To 2035: Predictive Maintenance Demand Drives Growth - News and Statistics IndexBox",
-      "source": "IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNkVqS1pKeXVycU1NblpQNnpPX19WS01mWmU2MDc1Y3BoWWdBSmVQX05aMUwySkUzZUJuWDY1TVZzVkYyUFE5bEdERXhBUFFMQ1BWeEtmejlEYUl5S0ljUW1hcHRyYXJWd2FiRlVGd21iZnBKal83R2otbm0wOWFCaWU0anFlRmZvTHNTdDJEN0R5NU84Z09TamVjSEZrWWEyWEd6eEt5Z3ZhWFJ1TnZ2RVRDckFoRFJ4Qkd0cFZpVTJpbXF6NkFPWm5PVWV5Z2FQTjZDeXpNVnV1WnM?oc=5",
-      "category": "设备监测",
-      "date": "2026-11-30T10:16:04+00:00",
-      "image": "assets/monitor.svg",
-      "opportunity": "可探索单类设备的异常预警、维护工单和月费服务。",
-      "image_alt": "新闻来源图片或设备监测类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "Schneider Electric and Nestlé collaborate to cut factory climate-control energy use",
-      "summary": "Schneider Electric and Nestlé collaborate to cut factory climate-control energy use markets.businessinsider.com",
-      "source": "markets.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVm80TUlQdml4Y3NlaWxKc2RCSjNqZUhycGt0LWlqVVhPRUswUE1mUURjR2VHV05oaWNWNnBTWU1xUEVfTXNzZmxEc2NWM1lDZmFiaFpPcWpxNUw2WHBKTGVaRWNoU0lWUTRvUUpfSkcycUxHMGVVd015cGdEN0lneW5IXzVUdXZHakwyTXVpWUFSbUQtZnduVzVBWXNSXy12Tm5DVV9fZ000MEtjMlZIbHFEUG1udFZOdXUyeU0yQk8wdV9fVWFIcUpncXhmSzRISEt6UkJBSUQ?oc=5",
-      "category": "能源与效率",
-      "date": "2026-11-30T09:17:14+00:00",
-      "image": "assets/energy.svg",
-      "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
-      "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "Lyophilization Equipment and Services Market Set to Expand at 9.1% CAGR During 2026–2035",
-      "summary": "Lyophilization Equipment and Services Market Set to Expand at 9.1% CAGR During 2026–2035 Market.us Media",
-      "source": "Market.us Media",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05RlZZZVBsbTZzX09LS2gzV1VSU3NTZWtCU2VEdXA5Y1NLUnh1eUZIdHVCM2FoX1l4WkR3c2Z0Q1I2TWNuVkQtQkxSc3NRdVZGclhuaUYxSXVCNmJpTGVJbGFYX1Z6XzdfWVVnRjJjVEZ6d0xiUzQ4ckQ2TWJ1Uzg?oc=5",
-      "category": "能源与效率",
-      "date": "2026-11-30T09:14:05+00:00",
-      "image": "assets/energy.svg",
-      "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
-      "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "The industrial energy waste hiding in plain sight",
-      "summary": "The industrial energy waste hiding in plain sight Process and Control Today",
-      "source": "Process and Control Today",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMVU2OUxMazFjclh1YnptRlU1Yk9vcVg1SVNiR2tmNGtJcE5pbnVKMm81OXJaTkI2eExfaEwyNGhyR3FlU29Jajg4cUV0S3lET255cVlaVmZ3UnYwTC1XMnNnQS1icGc1Vk1EX0Rpc2lndkxqQ2VvOEpqWXpTM2dPRk8xWQ?oc=5",
-      "category": "能源与效率",
-      "date": "2026-11-30T05:06:59+00:00",
-      "image": "assets/energy.svg",
-      "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
-      "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "Indian Startup IPO Tracker 2026",
-      "summary": "Indian Startup IPO Tracker 2026 Inc42",
-      "source": "Inc42",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnS183TEQzMHI1QjlKSDhLSmhWSWhMLTBYanJITEFPYU9wSEJDYTZTMXhMUDAtV1hQYnZETzBCLWJGYTV4aVhUcDUyQ2xDbU5BMnBfWVNSN0YxNVhmakQ1U0tNLXgzOUxhbkJN?oc=5",
-      "category": "创业信号",
-      "date": "2026-11-29T08:00:00+00:00",
-      "image": "assets/startup.svg",
-      "opportunity": "关注其首批客户、收费模式及部署成本，而不只看融资新闻。",
-      "image_alt": "新闻来源图片或创业信号类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "VinFast’s Net-Zero Strategy Targets Electrification and Energy Efficiency",
-      "summary": "VinFast’s Net-Zero Strategy Targets Electrification and Energy Efficiency eeNews Europe",
-      "source": "eeNews Europe",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaeWxIcVRQSnpTZlV1MWdLVXdjQWx5d1RoY3NsOEg3cEZqS1g3bGExYllKMU9SUFBjOE5CY2phTHFncGVac0VvNjMwQ2VScFE1cVZhUDNndDJyamxZV2M4QzhBQUp2OXdER3BF?oc=5",
-      "category": "能源与效率",
-      "date": "2026-11-27T13:03:42+00:00",
-      "image": "assets/energy.svg",
-      "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
-      "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "NORD launches DRIVE MONITOR IIoT solution for predictive maintenance",
-      "summary": "NORD launches DRIVE MONITOR IIoT solution for predictive maintenance www.eurekamagazine.co.uk",
-      "source": "www.eurekamagazine.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb1A3d3RjbmN6TWVkNnExWnFkRUxqakxBSFJDNlhSLVNtelhmYll3dW9oV20wcTB3aURTQ0Zlc1FLMWluNWZMc2lDSExCbnFxcHpkUDdiM25fZ0c3elJVTXdVTEwzWUhJVS0yX1lpWWkzaEFNdHI0SGxHY1JHRnozaVdBanpweWUtYl85NmdCQUhqc1dCQmpZLVA2TURBMmJMMHdNRk9qR2tUT3RKZjRBeFRkQVo?oc=5",
-      "category": "设备监测",
-      "date": "2026-11-27T09:11:58+00:00",
-      "image": "assets/monitor.svg",
-      "opportunity": "可探索单类设备的异常预警、维护工单和月费服务。",
-      "image_alt": "新闻来源图片或设备监测类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "Split Learning Architecture Protects Industrial Sensor Privacy While Verifying Machine Repairs",
-      "summary": "Split Learning Architecture Protects Industrial Sensor Privacy While Verifying Machine Repairs Bioengineer.org",
-      "source": "Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNTAzSEZDb0NfcjNSYk9UU2JaeVNsSUJNTVVWVko5THZYODdaTWEyR1VJaDMzTFlKdFBITDdwZS1ISFQ1NlMwdlNNbWFOZkRSWGRyTU1VbDBKMGdGOXFWYlBOOWtEYVpqZzBSUDdhVGdGZ0VOTnZyZFhJTGdWblNFb2RQQlQzV3AxSkNTYTFhM2JRTmFtYldoT0ZRbjNiRFBHTzY1aDZLVUVPTngyZ0hEb1hGTVowWEMzN0xR?oc=5",
-      "category": "设备监测",
-      "date": "2026-11-26T15:36:42+00:00",
-      "image": "assets/monitor.svg",
-      "opportunity": "可探索单类设备的异常预警、维护工单和月费服务。",
-      "image_alt": "新闻来源图片或设备监测类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "Siemens Advances AI-Powered, Autonomous Production",
-      "summary": "Siemens Advances AI-Powered, Autonomous Production Advanced Manufacturing",
-      "source": "Advanced Manufacturing",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSWpBUnFqWHNZZXlDcVNoWlhGbW91b3g1RS1vYkZPQnBJazNkRzM5bEZ3WkhMaEhGTXd6SEZMVktneEpRcWdFdnVvMkhwUjdDM193emhCS2d2NWJHM1psOGl2Vnpnd2FJdGlPRW9YQjJHQzFmT0RMOXNQRU5TNDY4NFd3LXNhajFLNjZTUnJIc0lYd2libWRYT2xMVUFsZV9CTkMwUFkxdWVlTHhFTDJSSzVabjJ2ZnFaN1ZJYUVXTVlmdlFfVDV0TVZ4cVJJMzVKcE5JVVVsQzNDOXNjN1M1N2Nudjk1UHl6ZTc0THNSYmtBZ2E4?oc=5",
-      "category": "工业 AI",
-      "date": "2026-11-25T13:30:00+00:00",
-      "image": "assets/ai.svg",
-      "opportunity": "可从有明确 ROI 的单点 AI 工作流试点切入。",
-      "image_alt": "新闻来源图片或工业 AI类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "Top 20 Sustainability AI Applications & 7 Tools",
-      "summary": "Top 20 Sustainability AI Applications & 7 Tools AIMultiple",
-      "source": "AIMultiple",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PWUtzbTctalByblIzNGhRZTZzY19maW5QSjJLU3o2MDlocE1TeG9JeXZNdXBaSTJTRGZGS3ZnWTB2STVrOU04MkY4b1hrUHBlRUE?oc=5",
-      "category": "能源与效率",
-      "date": "2026-11-25T08:00:00+00:00",
       "image": "assets/energy.svg",
       "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
       "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
