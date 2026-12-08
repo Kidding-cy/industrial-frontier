@@ -1,6 +1,142 @@
 {
-  "updated_at": "2026-12-07T08:13:23Z",
+  "updated_at": "2026-12-08T10:55:58Z",
   "articles": [
+    {
+      "title": "60 Funds, $10.2 Bn: Deeptech, AI Emerge As Clear Favourites in 2026",
+      "summary": "60 Funds, $10.2 Bn: Deeptech, AI Emerge As Clear Favourites in 2026 Inc42",
+      "source": "Inc42",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNWZTbDAtTHo3bHkySVRXaG5ZSHpPQzFpcU5RRHNFa3JpdkhDTXJmS2RnbzNMM2xORnVvVnVOM1dMUFBfSHZsTlM2emt3QVVSbTBNYjAzWFk3eTZXSFd3akFYbklYWEtPYXBnd1h6N2NHX2dqWDlQakJMMHVzNzg1dWl1S195Q2lxYTJFRm5TMlA?oc=5",
+      "category": "创业信号",
+      "date": "2026-12-08T06:13:06+00:00",
+      "image": "assets/startup.svg",
+      "opportunity": "关注其首批客户、收费模式及部署成本，而不只看融资新闻。",
+      "image_alt": "新闻来源图片或创业信号类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "Are packaging factories ready for the AI revolution?",
+      "summary": "Are packaging factories ready for the AI revolution? Packaging Gateway",
+      "source": "Packaging Gateway",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNVM5WjUyYnUtQnhTOFRUX3BvT2IwU21lMnZjSV9BRTdUVlcwR21nTm53QjhMdE5SdXhOTnpWT2NRWGc5ck9CdUtOUWRHNjFISTJGaXMxb01SU0ZSMWdfM2JxRERySU5FY3UySmlWVDBYM2s5c0NfVzhaX3VWdTY5SUVqd3MwZU9CNVFUaVZPVGYtNHh6Z1VpNnRhOA?oc=5",
+      "category": "设备监测",
+      "date": "2026-12-08T01:32:34+00:00",
+      "image": "assets/monitor.svg",
+      "opportunity": "可探索单类设备的异常预警、维护工单和月费服务。",
+      "image_alt": "新闻来源图片或设备监测类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "Physical AI funding surged in 2026, driven by Bezos’ Prometheus startup",
+      "summary": "Physical AI funding surged in 2026, driven by Bezos’ Prometheus startup Manufacturing Dive",
+      "source": "Manufacturing Dive",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWENpYjVOUVRLcnZPaS1wbzY4MEItdDVsVzl2QWxQYS01RUl6RndOemZ0LTFsVTE1S01INXhILU1fbUlveHNJaEtfbW5LTXRadlViMmM0eDh3NTd5MmR5N2hqcDd5d2NTalUxdmNaSm52SGJkRVZCdzEtT3JYbkxVOTcwbHR0Wjl6N29MWnQ0ME9oWGVIUWFRNmlvVXNnTnRJQ1ZzUA?oc=5",
+      "category": "工业 AI",
+      "date": "2026-12-07T17:19:46+00:00",
+      "image": "assets/ai.svg",
+      "opportunity": "可从有明确 ROI 的单点 AI 工作流试点切入。",
+      "image_alt": "新闻来源图片或工业 AI类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "Hexagon Experts Predict Manufacturing Changes for 2027",
+      "summary": "Hexagon Experts Predict Manufacturing Changes for 2027 Design News",
+      "source": "Design News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGhHbmV0Q2U2YzJ5akhFSnlPa19Bdkk3aVAtQWV1UldISUJUSGFCaXc2ZW1wRTR6cGJ5RTRDZWsycXluekRoVkhsWXFPYnlNdXhUVkIyUVVLUGZMeElrUkgtYnhsZC0tSEpKMmVJQ1hnVTdqOHNmOGVvZXZsdndUOFNPczBhZm5EeVdGemNBTllRT1Y4Wkln?oc=5",
+      "category": "机器人",
+      "date": "2026-12-07T17:18:09+00:00",
+      "image": "assets/robot.svg",
+      "opportunity": "可探索软件集成、视觉检测或维护服务，而非自研机器人。",
+      "image_alt": "新闻来源图片或机器人类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "Intermodal Rail Gains Ground in Mexico's Industrial Corridors",
+      "summary": "Intermodal Rail Gains Ground in Mexico's Industrial Corridors Mexico Business News",
+      "source": "Mexico Business News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFJscHk0amdsdWxPVFpobmhOVzItdjBxanVzZ3pOX3ZaMERZdm1lWXJ4czZBRGIzZWIxSk4yMzdRNjZXOEwxT0htRGg1akZXcWFUTFF5eDdWRlY1c2xyVVdFNFRrclJfLUxKVWp3QkRNTGdtay1pOUxoNEVxVFMwVDFQRUUtYUVEckxkREVqdldram9zQnZuWklVc0xOV3AwV3c?oc=5",
+      "category": "能源与效率",
+      "date": "2026-12-07T14:05:10+00:00",
+      "image": "assets/energy.svg",
+      "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
+      "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "European tech weekly recap: €1.7B in deals and November's highlights",
+      "summary": "European tech weekly recap: €1.7B in deals and November's highlights Tech.eu",
+      "source": "Tech.eu",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSWhrbVB4R3pHXzdkOHl6THdBZ1dXbWpqUVVFTHlFZUp2T2RNTEhJM2RuejAzNGVwUHZlQUZwVF9xVEY0RHlZZndnYlRXTnliMUl3WmYxWWkwUDh1b25qb0NBa05lWnZSYnBpdkRDemtqd2dfdE9ieV9kQjF4TDFKTVZmZjU1ajdVS3FkVzJrekdmVndndUFMV0RwWQ?oc=5",
+      "category": "创业信号",
+      "date": "2026-12-07T08:32:03+00:00",
+      "image": "assets/startup.svg",
+      "opportunity": "关注其首批客户、收费模式及部署成本，而不只看融资新闻。",
+      "image_alt": "新闻来源图片或创业信号类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "Safran secures A350 predictive maintenance deal with Cathay Pacific following PAM launch",
+      "summary": "Safran secures A350 predictive maintenance deal with Cathay Pacific following PAM launch Aviation Business News",
+      "source": "Aviation Business News",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYnBHbW4zUGk2NVAxN2FjSk9YMXAwMmJrLUFtaDZyT244dnRhLXdaZVc1cTlITktlSG1UMTlvSFRNc1dCc3hPXzlJT3pVVHV0YXpJZ1pMY3VDNENwWktLTlVsZHd4U3JUUVlzMV9iVGNvenZ3SVIyLWJ4ZzdteVNZd0lGODVISnZMNG5qNU0tRkVFdXBVcVFyX21Rb2lNdkNKWUpyTmNqb1kzTG5BRmhsTGxNM1hBM0sxYjBObjFYSmRDNjdhODVOai1qTFBwVnFGSlhROURjLXRkV25ZSHc?oc=5",
+      "category": "设备监测",
+      "date": "2026-12-07T07:45:00+00:00",
+      "image": "assets/monitor.svg",
+      "opportunity": "可探索单类设备的异常预警、维护工单和月费服务。",
+      "image_alt": "新闻来源图片或设备监测类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "Path Robotics announces $300 million Series E Financing at $2.45 billion valuation to scale physical AI for manufacturing",
+      "summary": "Path Robotics announces $300 million Series E Financing at $2.45 billion valuation to scale physical AI for manufacturing Defense and Munitions",
+      "source": "Defense and Munitions",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOSF9BUjJKN01FS2pyOGY4RkVBLU1UNnVCR3dmYmlWQl9FUlEzVXV2QjVGYXVhSUdXa29LNlp1VE0xLW5JNjJ0U0tLVEJMUTJwTzFWczJfdFRtLVluaFdGSFRIYUs0REtKQS1MSnozcTUzMlV2OWl1R1ZKM2daVTMtay1WV3I0aTBBTUEyWmw5OU4wQWRiQzNhdU1raDBqb0RXcXhubmtqT2hwNjc4Vk1FVDBvd3RxaEI5bkhxZ2pka05zVmt3aE5tZjY5ZFBaNS1IVEVnUkFBbmNjWllpZUx6eGlPdjhVdGs4SkJXUXNSV1g3Z0s1Z213YnNrenVMcktZV0pLNmh3TmRwT0dzREVXX1JLRQ?oc=5",
+      "category": "工业 AI",
+      "date": "2026-12-07T07:30:00+00:00",
+      "image": "assets/ai.svg",
+      "opportunity": "可从有明确 ROI 的单点 AI 工作流试点切入。",
+      "image_alt": "新闻来源图片或工业 AI类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
     {
       "title": "AV&R, INTEC ROBOTICS to build advanced surface finishing platform",
       "summary": "AV&R, INTEC ROBOTICS to build advanced surface finishing platform Aerospace Manufacturing and Design",
@@ -19,15 +155,49 @@
       }
     },
     {
-      "title": "Germany's Energy Outlook For 2027: Energy Security, Renewables And The Nuclear Debate – Analysis",
-      "summary": "Germany's Energy Outlook For 2027: Energy Security, Renewables And The Nuclear Debate – Analysis Eurasia Review",
-      "source": "Eurasia Review",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd0NOMk9EZ0E4dEhoRzhWUTFrTHRSdzNaY0g5eUFieC1oRTN4R3M0Qjg3bm15amtUX1JiZjZZQkRaTnpxQzN0a1JZVEhRLTZKdzlPZTlGSGoyT1JQdWU1RVNsTHlWWFkyWXhXN2d6X2pSa2tnMXpaZUVRS2pFR1EwUWlyRTJSNTBSa3h6WkN5aEttclhXYnZhWGVLUm5Pa040UmxudEltTlpJa3YxNkFsNHJDOTBoUTJDbHhZNXhZdXdhSjFkV25OMzVxdw?oc=5",
+      "title": "Robots in Data Centers — Use Cases Across the Entire Lifecycle | by Paulina Szyzdek | Dec, 2026",
+      "summary": "Robots in Data Centers — Use Cases Across the Entire Lifecycle | by Paulina Szyzdek | Dec, 2026 DataDrivenInvestor",
+      "source": "DataDrivenInvestor",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRVJwN0V1UkhPNEt6ZHROTWJGd1ZHWXVyUUxQNThsUjJ6U2NzTGdnVERCaVpNM09Jb2gzRGNLZ09Vdk94bGdzTWhidUJCM19RTEdoWXBlOF9ydFNmNHNHaENKaDZXbTVES3h5ZjIwYl84VnkwT2FCOWxIc3RjOThxdm13WXR6bnFObWtaX2FqRzRyRjhtOV92cUtwTUw5N1BjODBIaWI4NTRyNkh4cWdxRg?oc=5",
+      "category": "机器人",
+      "date": "2026-12-06T19:05:45+00:00",
+      "image": "assets/robot.svg",
+      "opportunity": "可探索软件集成、视觉检测或维护服务，而非自研机器人。",
+      "image_alt": "新闻来源图片或机器人类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "Energy Transition and Industrial Supply Chains: Italy and Europe’s Competition for Industrial Value",
+      "summary": "Energy Transition and Industrial Supply Chains: Italy and Europe’s Competition for Industrial Value https://debuglies.com",
+      "source": "https://debuglies.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS3hIczhwYVFaLXV2OEg1VlI0M2M1VUNRa1MwVzlfTGllWkdsMlJmdEdNbUZ0MXBtVlJnR1FjZ19WRFBqZjFSMFFHcTZMTldIOFE1VU5KelJKalV3ZzF1VjU4SXVGS3cxM1B2OVluTldnY29mZTgwVlJHZ2VsWFotZlJwUGFFVk43VmNraFNoTjZQTEh1Y1pySHZyRWhUYXdLTDJpR0c4VWJOanVwcW8xdGNtY0pYb3k3Qm9SeU5RamhDdmRyaUNsbFRlTQ?oc=5",
       "category": "能源与效率",
-      "date": "2026-12-06T03:09:46+00:00",
+      "date": "2026-12-06T10:30:16+00:00",
       "image": "assets/energy.svg",
       "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
       "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "Indian Startup IPO Tracker 2026",
+      "summary": "Indian Startup IPO Tracker 2026 Inc42",
+      "source": "Inc42",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnS183TEQzMHI1QjlKSDhLSmhWSWhMLTBYanJITEFPYU9wSEJDYTZTMXhMUDAtV1hQYnZETzBCLWJGYTV4aVhUcDUyQ2xDbU5BMnBfWVNSN0YxNVhmakQ1U0tNLXgzOUxhbkJN?oc=5",
+      "category": "创业信号",
+      "date": "2026-12-06T08:00:00+00:00",
+      "image": "assets/startup.svg",
+      "opportunity": "关注其首批客户、收费模式及部署成本，而不只看融资新闻。",
+      "image_alt": "新闻来源图片或创业信号类别备用插画（非新闻现场照片）",
       "analysis": {
         "pain": "根据原文核实客户实际痛点，需进一步访谈",
         "entry": "从可量化的单场景试点切入，验证需求",
@@ -45,23 +215,6 @@
       "image": "assets/robot.svg",
       "opportunity": "可探索软件集成、视觉检测或维护服务，而非自研机器人。",
       "image_alt": "新闻来源图片或机器人类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "Power Analyzers Market To 2035: Data Center Demand Drives Growth - News and Statistics",
-      "summary": "Power Analyzers Market To 2035: Data Center Demand Drives Growth - News and Statistics IndexBox",
-      "source": "IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOejR2R3A4NjRlUTRFMmQ3dVVLN1I2SEFFV2hyMHBaNnR5MUpCTlpOM3pxUHlwVTRnVjNuTmlSUlBfNnRnNUVpX3lsTVBlV094SG1LSFg5ZVF4WW9DU281cHIxNUVkaUxMMUNLMnN0Wl82ZXY4cVlGQkdFTGJUNGZWdzZPaC0teXVlUlpFdDFiem5nV21qRjBycDJrMWp3TWd1MjgteTN1Zm4zNDlWbzBqdks0UEFaYkU?oc=5",
-      "category": "能源与效率",
-      "date": "2026-12-05T12:21:06+00:00",
-      "image": "assets/energy.svg",
-      "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
-      "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
       "analysis": {
         "pain": "根据原文核实客户实际痛点，需进一步访谈",
         "entry": "从可量化的单场景试点切入，验证需求",
@@ -138,23 +291,6 @@
       }
     },
     {
-      "title": "Global Hydraulic Component Market Size, Share, Trends and Forecast to 2033 | Automation and Smart Hydraulics Drive 5.6% CAGR to $86.7 Billion",
-      "summary": "Global Hydraulic Component Market Size, Share, Trends and Forecast to 2033 | Automation and Smart Hydraulics Drive 5.6% CAGR to $86.7 Billion Supply Chain Digital",
-      "source": "Supply Chain Digital",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tbWlVS21icnFnVGhVejlfd18wVTk2STJadWh2bEdSSVRFV05pWkNMS08wdGhnQWlJZWdoLVdjWmR6SVdfdmRTWC1kM2VWdWFkX1EyNjN6RGp3akVRbnBMdlZn?oc=5",
-      "category": "能源与效率",
-      "date": "2026-12-04T16:36:39+00:00",
-      "image": "assets/energy.svg",
-      "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
-      "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
       "title": "The rise of the autonomous robotic workforce",
       "summary": "The rise of the autonomous robotic workforce Intelligent CIO",
       "source": "Intelligent CIO",
@@ -189,15 +325,15 @@
       }
     },
     {
-      "title": "Unicorn startups in Germany (Dec, 2026)",
-      "summary": "Unicorn startups in Germany (Dec, 2026) Tracxn",
-      "source": "Tracxn",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ2RmT1M2NWl3NW9Da2pCcDl4ZUw1RmFZbmVlRTdaQXRGRVlydmJTNnRzcF9TRnJLUXRfbXFqT0FUbTF3WjFLdzRvbjhXbThfcTE0M01zdk9UR1NQSDJXdGR5dWxVSGdvRjl0Z200akpHSVZSOFFoaV9OT2lBUUgwX0tQTEk2em5hZnpFM2JFLTlWWlV1UmE0R21RNA?oc=5",
-      "category": "创业信号",
-      "date": "2026-12-04T12:22:28+00:00",
-      "image": "assets/startup.svg",
-      "opportunity": "关注其首批客户、收费模式及部署成本，而不只看融资新闻。",
-      "image_alt": "新闻来源图片或创业信号类别备用插画（非新闻现场照片）",
+      "title": "New Resource Aims to Increase Awareness of SPE and Its Benefits for Industrial Automation and the Industrial Internet of Things",
+      "summary": "New Resource Aims to Increase Awareness of SPE and Its Benefits for Industrial Automation and the Industrial Internet of Things ARC Advisory",
+      "source": "ARC Advisory",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbktvZFp4UzFIOVdteURBRW94ZnVkNW9ZX19ZQVBjWWtybGg3NUZKcmE0MC1FaGVSNnpSaGZOV1oxS0J0dGRhdWVGNXlEV3J5NTRWd05sNE5MVkhRcjBMZUVTR211UmdjM1dlczN5UmVWQXJtdGY5NHJEaUZLbEhfQUdmUTZXdU80Q3NKRHlRQXdnaDFvQl9XMG5oS3N6NzhXcWJocG9RTHd2aDRSaGtnMnZYZ3A?oc=5",
+      "category": "设备监测",
+      "date": "2026-12-04T12:00:00+00:00",
+      "image": "assets/monitor.svg",
+      "opportunity": "可探索单类设备的异常预警、维护工单和月费服务。",
+      "image_alt": "新闻来源图片或设备监测类别备用插画（非新闻现场照片）",
       "analysis": {
         "pain": "根据原文核实客户实际痛点，需进一步访谈",
         "entry": "从可量化的单场景试点切入，验证需求",
@@ -240,23 +376,6 @@
       }
     },
     {
-      "title": "AVGC-XR: Powering India's Next Creative and Digital Economy",
-      "summary": "AVGC-XR: Powering India's Next Creative and Digital Economy Nasscom",
-      "source": "Nasscom",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQUllSFpJcHVFQzczSk53bW9XdHVlOFhBM1AybjgyRzZSdXBzSDFXaVZxTmo2X3dhdS1OYjZPZHVTb2FIeHJ2Zk40RmNUQjhYaUxYRWVNUFhYN1hOalFQcUQyOWFPUHdVeE40Njg4LTdjMFFGcmVHMFduUjR3V2VSRGI5V1hOTS0yVXB5ZW05TUdqUFphWXRuclNCd1RGZjFUMENROHFyOFQ?oc=5",
-      "category": "创业信号",
-      "date": "2026-12-04T07:19:25+00:00",
-      "image": "assets/startup.svg",
-      "opportunity": "关注其首批客户、收费模式及部署成本，而不只看融资新闻。",
-      "image_alt": "新闻来源图片或创业信号类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
       "title": "Vibration Sensors Market To 2035: Predictive Maintenance Drives Growth - News and Statistics",
       "summary": "Vibration Sensors Market To 2035: Predictive Maintenance Drives Growth - News and Statistics IndexBox",
       "source": "IndexBox",
@@ -283,125 +402,6 @@
       "image": "assets/energy.svg",
       "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
       "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "Rockwell Automation Shares Rise 1.6% as NVIDIA-Backed Industrial AI Runs on the Factory Floor",
-      "summary": "Rockwell Automation Shares Rise 1.6% as NVIDIA-Backed Industrial AI Runs on the Factory Floor BigGo Finance",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mZElyRm1jNDNfa0Y3Tmx2UFdnaWpvZ0RQNVdrblk4bi1IQURDNnNhdEl0M0ZMcDBFWEpvbkpHd3kzOG9VaFhyN2RKa21pcGdudE5maVdETjBMRzZrMFUwVUpfM1A2OTIzUXRGLTN2c1NoNnRDNXc?oc=5",
-      "category": "工业 AI",
-      "date": "2026-12-03T21:05:00+00:00",
-      "image": "assets/ai.svg",
-      "opportunity": "可从有明确 ROI 的单点 AI 工作流试点切入。",
-      "image_alt": "新闻来源图片或工业 AI类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "The new imperative for modern manufacturers: do more with less",
-      "summary": "The new imperative for modern manufacturers: do more with less Putman Media",
-      "source": "Putman Media",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcnhoSlhDdVNqRE9lLUVKaVI3WVFMVHJFZHFVMkJ0X204RkFqMFF0ZUNsU283dlR2a2FDZW5SSXhpMW1KS3cyd0ZmcVdVSTd4bi1qWmVNWkJuc1YwQVdfNHpQYkY5WVY4X1YtZWlpTlZiRjRTMkt3YzJBZ2ZpdmpDOXZzSkpsbk0wdnRycFJCWm5LQXNhUGVGdkJzd0ExMmxHUFliQmJtRkR4aGV3Tk5MWkFqWHNEcTlUdXhndEh1WlZnV3IwWDlXTGlNdmJWZ09vNVo3RHVpZw?oc=5",
-      "category": "设备监测",
-      "date": "2026-12-03T20:00:29+00:00",
-      "image": "assets/monitor.svg",
-      "opportunity": "可探索单类设备的异常预警、维护工单和月费服务。",
-      "image_alt": "新闻来源图片或设备监测类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "Mexico's Industrial Growth Drives Power Grid Investment",
-      "summary": "Mexico's Industrial Growth Drives Power Grid Investment Mexico Business News",
-      "source": "Mexico Business News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeldxT0YtcEs3VzV3NVpjcEhXZVFKSnpSZmlVLU0zT0hqVkYyMTlJZDlCYTJUYmJzUTdMSDc0a25QRmlQbF8xSWJCWEY5ZWg5eHNrQmJUZ2ZwZ21kbXlpdjNaVHMwWlJGbXRmeFdQZXpJYUZFQU8yV183SGZTRnJ1SlVoSHBrNDhxUTlKVlBaWnI4b3ZLR1BZUTcwejZ3NWZrN19iUw?oc=5",
-      "category": "能源与效率",
-      "date": "2026-12-03T15:13:47+00:00",
-      "image": "assets/energy.svg",
-      "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
-      "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "Algo8 AI Deploys Sovereign, Air-Gapped Industrial AI Across a 41-Stage Defence Manufacturing Line in India",
-      "summary": "Algo8 AI Deploys Sovereign, Air-Gapped Industrial AI Across a 41-Stage Defence Manufacturing Line in India Yahoo! Finance Canada",
-      "source": "Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWc2RWFIdFlDU3o5aHc4enpHYWswS0lXTGFOa2RkWW5KeTZQb2R3WmRKSnJFai1KbTF5WGM1bzFWTEhrZjRyTUNsOGpYWnhsbndURGtYeXo1YTFpQUlNQkF1bWhybHhYQW1PbEpSVWpaWG1vRElEc3VOSVhBTzNyRDRhNG1TZw?oc=5",
-      "category": "工业 AI",
-      "date": "2026-12-03T12:00:00+00:00",
-      "image": "assets/ai.svg",
-      "opportunity": "可从有明确 ROI 的单点 AI 工作流试点切入。",
-      "image_alt": "新闻来源图片或工业 AI类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "Beyond Manufacturing: Asia's Race to Build the AI Factories of Tomorrow",
-      "summary": "Beyond Manufacturing: Asia's Race to Build the AI Factories of Tomorrow CEO Insights Asia",
-      "source": "CEO Insights Asia",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYzhwSTh6akVyNl9kV0FicjVzRnlGN01LdkVKNjgyMWoxWWp5dHZ2Qk9jNVZVNUJrQXpwMHYzM1BROXA2bUJfN2ZWa2tGRDRVZm1KTWVQVFVDQV95djNVWlkxQjRoVEtzV2x5RUQ5ajI0STRfZXFDeF9nNFZhUnhSYXVpeDZEMVFmcTJoRk5NVng2U3dnVUN0czdCekhnb1g4Q3RMaG84TVZDYVJEOVdYRWNiZXFiR1JIMjNQSS1HLU9yZUJzSktxdnNJUG5NRlk?oc=5",
-      "category": "工业 AI",
-      "date": "2026-12-03T11:20:18+00:00",
-      "image": "assets/ai.svg",
-      "opportunity": "可从有明确 ROI 的单点 AI 工作流试点切入。",
-      "image_alt": "新闻来源图片或工业 AI类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "For Manufacturers, AI Replaces Tasks, Not Talent",
-      "summary": "For Manufacturers, AI Replaces Tasks, Not Talent SupplyChainBrain",
-      "source": "SupplyChainBrain",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb0RBZUZ6SEZac0VoMlVmVjJHMFJBTHRiOXJSUkFTRlQ1SWxVNlJIYkdheWJQRHlqVmQ4WC1DUGlVeGRrUlJXblRySEFLS1JDeDExMmZvbVVMazBlSzFnX1FIRkxKTW5XRFhkZ2gyMlVYRTJBVVd0eVBlczRCSFl4VmFJMjNMMjNQT1M4cWk1ZkowZzlkMGlUX0JxZFhrcHY4ZTR5YmVWZVFOSkg2SGlkMkowa3lUdzY3MHNnVG94YUV5X1JhUUItaTBkZWc?oc=5",
-      "category": "工业 AI",
-      "date": "2026-12-03T08:46:13+00:00",
-      "image": "assets/ai.svg",
-      "opportunity": "可从有明确 ROI 的单点 AI 工作流试点切入。",
-      "image_alt": "新闻来源图片或工业 AI类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "Kellanova, Siemens Deploy AI, Digital Twins at Pringles Plant",
-      "summary": "Kellanova, Siemens Deploy AI, Digital Twins at Pringles Plant Food Manufacturing",
-      "source": "Food Manufacturing",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS3hESjR5WXpnbVJGN3NZU1Fua01Kd0MzU3BYTTBFVVNkVkNxdFJDZF9vd2Zyc2lTdFAwR3BOTnRNRUU4OS1nMVdPS01YOTJLeUVFT3ZBd1FlX3BGTS12dmdHUkk4ZUtudXpHUEVnd1ZwUGtHTklCaEFvT0x5SmQ4aXZSeUl0RHFNV0xEc3VYODhpTHNNYlZiVWFrZEtlS3JQeDhiaUJyOWpvNnd2NU1XVXNac1F1THM?oc=5",
-      "category": "工业 AI",
-      "date": "2026-12-03T08:00:00+00:00",
-      "image": "assets/ai.svg",
-      "opportunity": "可从有明确 ROI 的单点 AI 工作流试点切入。",
-      "image_alt": "新闻来源图片或工业 AI类别备用插画（非新闻现场照片）",
       "analysis": {
         "pain": "根据原文核实客户实际痛点，需进一步访谈",
         "entry": "从可量化的单场景试点切入，验证需求",
