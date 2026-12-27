@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-26T05:53:58Z",
+  "updated_at": "2026-12-27T05:46:23Z",
   "articles": [
+    {
+      "title": "Indian Factories Add 10,500 Robots as AI Targets 2027",
+      "summary": "Indian Factories Add 10,500 Robots as AI Targets 2027 shattered.io",
+      "source": "shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLWpvMmo5RHBjNWJPR1d2OVZSdGJsbUc3ZTdQVW56RUZubFV0dlZKdWQ3VFo5OUV6WjRxOFoxcFNLWTlqQzVGOU5WaWNWZXBxeVcxMG8zRkFaeC1MbWJsYzNXTWMyZGQwcUNkRy1tTFFoRElZX2lxN2lKenRPeGNweGFlb0FsNWJCM1A1RzlVUms?oc=5",
+      "category": "机器人",
+      "date": "2026-12-27T04:33:57+00:00",
+      "image": "assets/robot.svg",
+      "opportunity": "可探索软件集成、视觉检测或维护服务，而非自研机器人。",
+      "image_alt": "新闻来源图片或机器人类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "AI in action: The powerful ways it's reshaping factory operations",
+      "summary": "AI in action: The powerful ways it's reshaping factory operations Electronics360",
+      "source": "Electronics360",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZU1pXzV4ak53UGhjZ1prMnREbnY3Q00xdmpESjUzTWFSU2JJSk1YWXNNRmIxVXFBTExwQ2s0UGJNU29rVldPLXl5aVFIUHFsRDVqcWxiaVpMMHFqeHU2VVpDeG9qelpTSjJrWU9hQlBTZjVnWS1xR1hSUEFqYzROTUl2UDZLTngzWlhRaE9ZNlpyVDdxbTBMdmFiejdiLXhtUzdndmoySXJvU2lCQmpGYWFlTEhkNk0?oc=5",
+      "category": "工业 AI",
+      "date": "2026-12-26T12:00:00+00:00",
+      "image": "assets/ai.svg",
+      "opportunity": "可从有明确 ROI 的单点 AI 工作流试点切入。",
+      "image_alt": "新闻来源图片或工业 AI类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
     {
       "title": "NORD Drivesystems to show modular drives for intelligent automation at MODEX",
       "summary": "NORD Drivesystems to show modular drives for intelligent automation at MODEX The Robot Report",
@@ -19,23 +53,6 @@
       }
     },
     {
-      "title": "Choosing the Right Supplier: Comparing Leading Steam Turbine Manufacturers in China",
-      "summary": "Choosing the Right Supplier: Comparing Leading Steam Turbine Manufacturers in China EIN News",
-      "source": "EIN News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeHUzQl9zbEVIVW1Icnhja0hITE04azRRdWxYYVZZWGYyc2NyZHNBRWVGMFFRMFBRdk5ad3NkMWpBemJvbFc0dmR2ZVJ4TFhmUlhLUWVNbzI5QlIyc2FFWVlnU29ZSWZ2bzlkSGU4UlhscjV0Z0U2R0sxTmRndWZBdHBYRW9NX282SlhtUUdjM0hMRTAwcE1KNlJKYzBsallZUTNNVnloUFgyRjBMa2JqSnV5UG9xWUpaM19uajZjRllodw?oc=5",
-      "category": "能源与效率",
-      "date": "2026-12-25T02:23:00+00:00",
-      "image": "assets/energy.svg",
-      "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
-      "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
       "title": "China’s humanoid robot makers pivot from entertainment to manufacturing",
       "summary": "China’s humanoid robot makers pivot from entertainment to manufacturing South China Morning Post",
       "source": "South China Morning Post",
@@ -45,6 +62,23 @@
       "image": "assets/robot.svg",
       "opportunity": "可探索软件集成、视觉检测或维护服务，而非自研机器人。",
       "image_alt": "新闻来源图片或机器人类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "Water-Heating Savings Start with the Right Partnership (Conclusion)",
+      "summary": "Water-Heating Savings Start with the Right Partnership (Conclusion) American Laundry News",
+      "source": "American Laundry News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUllSTUpBbVFCMkRMUGQxZXhsZWlZdDFqNEtSdkZEZlZkME1DQUFUMWJfM0FsY3ZTSVpCX0d3bDl4Y19yeVhXQmx2NkVGdUlBUm1ZYTB0WUNNNjBJdmJGdzZPNTJrc3ByZ09YbE1NR3VuTUpPNDA5bUtJU3lBLWJ4cDNnS242QlJ1aXNwSDRhTjRYdTBWZFZWSklvd0RHQQ?oc=5",
+      "category": "能源与效率",
+      "date": "2026-12-24T12:05:02+00:00",
+      "image": "assets/energy.svg",
+      "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
+      "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
       "analysis": {
         "pain": "根据原文核实客户实际痛点，需进一步访谈",
         "entry": "从可量化的单场景试点切入，验证需求",
@@ -138,23 +172,6 @@
       }
     },
     {
-      "title": "assemblean raises €17.5 million to take on manufacturing, wiring and all",
-      "summary": "assemblean raises €17.5 million to take on manufacturing, wiring and all Digg",
-      "source": "Digg",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5tV3B0M0E0d1J0MDFZdFZieFhsY0xwWUI2VFV0UDNxNW5Ec09Qd3dfUUEycGJsN1ZfOEtNYl9SVHpqaU5B?oc=5",
-      "category": "创业信号",
-      "date": "2026-12-24T00:56:56+00:00",
-      "image": "assets/startup.svg",
-      "opportunity": "关注其首批客户、收费模式及部署成本，而不只看融资新闻。",
-      "image_alt": "新闻来源图片或创业信号类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
       "title": "SMX Targets the Next Industrial Revolution With AI Built for American Manufacturing",
       "summary": "SMX Targets the Next Industrial Revolution With AI Built for American Manufacturing The Des Moines Register",
       "source": "The Des Moines Register",
@@ -198,23 +215,6 @@
       "image": "assets/startup.svg",
       "opportunity": "关注其首批客户、收费模式及部署成本，而不只看融资新闻。",
       "image_alt": "新闻来源图片或创业信号类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "Aging equipment could drive blow molding machinery sales in 2027",
-      "summary": "Aging equipment could drive blow molding machinery sales in 2027 Plastics News",
-      "source": "Plastics News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNldxbWZCSW5ENFFILXFaQjEzT21SLVFXUHc3MDdveWcwQmRVX01wT0oyWVhVeW5ESEFUdC1fZlkzWHBjMlg1X29XcTZNeVlWTmxuOFp4aXZIUkYtWmFmUUFoVXNjZkRLcFBvdlY1RktSNUFKbWRUNGJoNHZOQjFOYnVhcVBPcUJ0WlVVTGFSWFc4QQ?oc=5",
-      "category": "能源与效率",
-      "date": "2026-12-23T13:10:00+00:00",
-      "image": "assets/energy.svg",
-      "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
-      "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
       "analysis": {
         "pain": "根据原文核实客户实际痛点，需进一步访谈",
         "entry": "从可量化的单场景试点切入，验证需求",
@@ -308,6 +308,40 @@
       }
     },
     {
+      "title": "NOM-004-STPS Compliance Docs for Automated Lines in Mexico",
+      "summary": "NOM-004-STPS Compliance Docs for Automated Lines in Mexico Mexico Business News",
+      "source": "Mexico Business News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONktyR3RrOTcxS1BsZjFROGlzR3RDUDliem9tX0JOUW1QY2tPOVhwcUJleGpzcmZuV3gtcGtDd3V0R1ZQZl9pVXQ5VDdVRDd0NkpveWstTExLdE9sU2l2NXp5RGpjZjZhTEp5SUpGdWFRTUJxSXJpOXMtbXVWZ2J5R0hsRDNZRXVsVFNaaHdOWFNMY0w4RG4xX1U3NA?oc=5",
+      "category": "设备监测",
+      "date": "2026-12-22T15:54:21+00:00",
+      "image": "assets/monitor.svg",
+      "opportunity": "可探索单类设备的异常预警、维护工单和月费服务。",
+      "image_alt": "新闻来源图片或设备监测类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "Automotive, Aerospace Supplier Integrates Physical AI With Factory Robots",
+      "summary": "Automotive, Aerospace Supplier Integrates Physical AI With Factory Robots Assembly Magazine",
+      "source": "Assembly Magazine",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTXktblNwcFV6UGNFQ0lhS1hfVmtEaV9tdkowNlFkN1VFRHNuQUNoMldwODVsMWZGSXFLU1B6aEwtb1JjMXo0Z0pwRlhldm85c2ltcDdHeHloTGMwUnZMeUc5aXNKaUpEVExBSWlLRWM0NWZfcHBoQzNzZHA0QU9IX2Zyd2VkRFNOMkx0akJxdjdvMURhQmNrWWh6eXVqRXhhWFpUcExjWkgwZXQzanhrVEg3bkVQN2M?oc=5",
+      "category": "机器人",
+      "date": "2026-12-22T15:01:00+00:00",
+      "image": "assets/robot.svg",
+      "opportunity": "可探索软件集成、视觉检测或维护服务，而非自研机器人。",
+      "image_alt": "新闻来源图片或机器人类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
       "title": "Overcoming downtime with thermal fluid management",
       "summary": "Overcoming downtime with thermal fluid management Engineer Live",
       "source": "Engineer Live",
@@ -351,40 +385,6 @@
       "image": "assets/startup.svg",
       "opportunity": "关注其首批客户、收费模式及部署成本，而不只看融资新闻。",
       "image_alt": "新闻来源图片或创业信号类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "CynLr and Tech Mahindra Partner to Advance AI-Powered Adaptive Manufacturing",
-      "summary": "CynLr and Tech Mahindra Partner to Advance AI-Powered Adaptive Manufacturing Metrology and Quality News",
-      "source": "Metrology and Quality News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb1lyNno1RWRKV3dCcXRKU1Y3MksyaWdTSk1BTGxJUFFweXBTdFhzdVI5SDQ1d3RJOS1EeWpJZUNUOEJZSjVNejNINDdmWGc5bEtrcEl6R19hbVFIUm1iNlU5ZWhHOGQ3UkQxTnpCaTFlS0NRcUNtNFlzelVFNUE0T0xFV0NRN1hJLV9fMkNkbkNkNmJkNGREa3Q2QVRzRnE0YUE?oc=5",
-      "category": "机器人",
-      "date": "2026-12-22T06:00:30+00:00",
-      "image": "assets/robot.svg",
-      "opportunity": "可探索软件集成、视觉检测或维护服务，而非自研机器人。",
-      "image_alt": "新闻来源图片或机器人类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "Spotlight: Autonomous Haulage, AI Analytics Modernize Buenavista",
-      "summary": "Spotlight: Autonomous Haulage, AI Analytics Modernize Buenavista Mexico Business News",
-      "source": "Mexico Business News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOThUcjFLLXQzX3VVQkFqWjdmUm1qd2VGYjFrUHRYejU0a0FyMTF2ZF82Z0JmS0V1MUdBbDBnTGk0dmtEUUJqczQyTWpUdXRYaFVGOE8ycW5hbXV5ODI0ck80LUhzbWsydkhDSjB0MndmZmVIakhZV28taE44dzZHR18wdVRHTFRIa0E2LWRNbXhXa05NaW9KY0U3eHotYU1SSENWeQ?oc=5",
-      "category": "设备监测",
-      "date": "2026-12-21T20:31:32+00:00",
-      "image": "assets/monitor.svg",
-      "opportunity": "可探索单类设备的异常预警、维护工单和月费服务。",
-      "image_alt": "新闻来源图片或设备监测类别备用插画（非新闻现场照片）",
       "analysis": {
         "pain": "根据原文核实客户实际痛点，需进一步访谈",
         "entry": "从可量化的单场景试点切入，验证需求",
