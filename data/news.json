@@ -1,6 +1,125 @@
 {
-  "updated_at": "2026-12-30T06:28:40Z",
+  "updated_at": "2026-12-31T06:22:33Z",
   "articles": [
+    {
+      "title": "Fragment",
+      "summary": "Fragment yespress.io",
+      "source": "yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1kbTNyV0JuWjNrbFpqcDNCS3NESEZseUljZGRlSDhUMjNXU0M2V1pjaDlnNHY3QzVobnMtSXdoOFJ5Zw?oc=5",
+      "category": "创业信号",
+      "date": "2026-12-31T03:31:33+00:00",
+      "image": "assets/startup.svg",
+      "opportunity": "关注其首批客户、收费模式及部署成本，而不只看融资新闻。",
+      "image_alt": "新闻来源图片或创业信号类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "AI Changing O&M for Operators of Generation Assets",
+      "summary": "AI Changing O&M for Operators of Generation Assets POWER Magazine",
+      "source": "POWER Magazine",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQy1sZmFyUVJJRXd6NGRlTjl4QkNKcWlneUJLa3ZTaDBWX0NXVFhORHNjOVVwMVJ2UzRBT0U0bDZlVkRwTEhZNFBXOWloT0s2djllNkhON19yMk5xZnNLY0IwNDExWW8tZGJIZVJSVG5fOU1DQlFEdnYxT2k4cjVzMA?oc=5",
+      "category": "设备监测",
+      "date": "2026-12-30T15:05:53+00:00",
+      "image": "assets/monitor.svg",
+      "opportunity": "可探索单类设备的异常预警、维护工单和月费服务。",
+      "image_alt": "新闻来源图片或设备监测类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "Mexico’s Industrial Water Reuse Requires Advanced Membranes",
+      "summary": "Mexico’s Industrial Water Reuse Requires Advanced Membranes Mexico Business News",
+      "source": "Mexico Business News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNk9wdzhpak1QNVM3dzJZb003VkhNaG41MVROV0szXzI4b1prajJ4S05fOE1TOEFUaDcxcl9pY1FCeG9QOUxEcUZXWHltbEtwNFcyT2pDN3ZMN3JDYl83dGlCME5Fa2kxVXo5aFpNdUFpeDVUQjN6OURYVHByajJMREMtX2VmVVMxc1hFMXZqNFotMXk2QVYyWm9fQzM3akNNbmt5ZlRiaTloUQ?oc=5",
+      "category": "设备监测",
+      "date": "2026-12-30T14:36:34+00:00",
+      "image": "assets/monitor.svg",
+      "opportunity": "可探索单类设备的异常预警、维护工单和月费服务。",
+      "image_alt": "新闻来源图片或设备监测类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "To predict AI in 2027, we look back at 2026",
+      "summary": "To predict AI in 2027, we look back at 2026 SmartBrief",
+      "source": "SmartBrief",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVk1WHRkaGdMclo5UEVHYndCWWhlOFREMEV1S0VMZXFyWkNGZ3E5RV9oQmN2cmMzVGNCYnk3YU5TSlh6d0gtQm4yYms1Tk8yb0c4M25mU0R5Y1VvRTE2MU50bGVvc2RJWkdwMTlYQ0RPMnNGcFpIM3dsWWlaR0xzVFc1ejg?oc=5",
+      "category": "机器人",
+      "date": "2026-12-30T14:26:30+00:00",
+      "image": "assets/robot.svg",
+      "opportunity": "可探索软件集成、视觉检测或维护服务，而非自研机器人。",
+      "image_alt": "新闻来源图片或机器人类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "IO-Link: making the connection from sensor to Edge computing",
+      "summary": "IO-Link: making the connection from sensor to Edge computing IOT Insider",
+      "source": "IOT Insider",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMnphSXF1NTVCalJmdkN3LV9lYmxINGF1LWxlbU1STVVPbUlZNEluamtWaEZTcHg2aERFYlRoSTl5dC1Yc0x3QWdRbzBXeXF3UDBxZ0s4SEtDWXFIQm9VRE4xOTZIR0lpQ0FNVmZPaWs3dVgweDdscHdxSXhValRFYjR3eHdqcGM2RV82RWFWRnprQWNXTTZadmZOdG02VzRReGxYYmoxLTdiVFZXdDBFYXAyVjRWSWdqSGUw?oc=5",
+      "category": "设备监测",
+      "date": "2026-12-30T09:00:21+00:00",
+      "image": "assets/monitor.svg",
+      "opportunity": "可探索单类设备的异常预警、维护工单和月费服务。",
+      "image_alt": "新闻来源图片或设备监测类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "\"Code alone is becoming less defensible; distribution, trust, integration, and accumulated context matter more.\"",
+      "summary": "\"Code alone is becoming less defensible; distribution, trust, integration, and accumulated context matter more.\" CTech by Calcalist",
+      "source": "CTech by Calcalist",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LNnlIdDNzMVpyWk1WaEFiZmR5T3Y4bmJKU0hDb3hOekM0VGRqdnpxQUdCYUVsTVF0d3NMcEt6YmwwQ05JSWVFNkVVU29ORUVqU0V3Wkk1M25xMEFTRmk5RzRpem1fNlk?oc=5",
+      "category": "创业信号",
+      "date": "2026-12-30T07:01:00+00:00",
+      "image": "assets/startup.svg",
+      "opportunity": "关注其首批客户、收费模式及部署成本，而不只看融资新闻。",
+      "image_alt": "新闻来源图片或创业信号类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "How Newtral Is Using AI To End Manufacturers’ Compliance Woes",
+      "summary": "How Newtral Is Using AI To End Manufacturers’ Compliance Woes Dailyhunt",
+      "source": "Dailyhunt",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdVZuSFAwM3R2TDVWVUxVMlJueG5CUVhpRFBhXzNpN1VENFpUal9fNVVlX0NVcnBleUJJZjlvSkxQaTJ3WUt4aEgtUF9iU3BfcmN0c3BkQ3gyaUpILUJxYmtWaFNRWThETkNZZzdodWpxbVF4YmF2Y2hwck1ZNlhTVDQ4dFhDcXZxT2Q0dTlqbmI2ZURTVW5tUEt4LU4xV29oTTFOYzIwUXdXUFpCX2pKb1JLalhGQWNlT3pzcmtBeld1bnl0cWticHhGTlk0b2JmV2g0Ug?oc=5",
+      "category": "创业信号",
+      "date": "2026-12-30T04:43:12+00:00",
+      "image": "assets/startup.svg",
+      "opportunity": "关注其首批客户、收费模式及部署成本，而不只看融资新闻。",
+      "image_alt": "新闻来源图片或创业信号类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
     {
       "title": "Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest",
       "summary": "Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest The Motley Fool",
@@ -45,23 +164,6 @@
       "image": "assets/ai.svg",
       "opportunity": "可从有明确 ROI 的单点 AI 工作流试点切入。",
       "image_alt": "新闻来源图片或工业 AI类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "How Newtral Is Using AI To End Manufacturers’ Compliance Woes",
-      "summary": "How Newtral Is Using AI To End Manufacturers’ Compliance Woes Inc42",
-      "source": "Inc42",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdEVMS2hHYURRcXphb0F6ZE5QQTRySlZsOTgtTWUwR2Mta3FFVjU2eW53Smc5OElLUWtZbXJTMV8zNUdhN0haWVhnRFlDanoxUEtrZXhReUt1bFM3X2tGOTV3bWo5ejJhMS05Z1VUMWhrQVp3REc2M0tfcWJJandtTGxvME1IMDdOdmQ5cG5maHZSZw?oc=5",
-      "category": "创业信号",
-      "date": "2026-12-29T18:14:49+00:00",
-      "image": "assets/startup.svg",
-      "opportunity": "关注其首批客户、收费模式及部署成本，而不只看融资新闻。",
-      "image_alt": "新闻来源图片或创业信号类别备用插画（非新闻现场照片）",
       "analysis": {
         "pain": "根据原文核实客户实际痛点，需进一步访谈",
         "entry": "从可量化的单场景试点切入，验证需求",
@@ -138,23 +240,6 @@
       }
     },
     {
-      "title": "Solar Energy, Automation Drive Food & Beverage Investments in Lat...",
-      "summary": "Solar Energy, Automation Drive Food & Beverage Investments in Lat... Industrial Info Resources",
-      "source": "Industrial Info Resources",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUWthVF9PNVpKYjEzLUpxTDFDX1VpZWJBcU9CLUhIc0czT05vSDJsakVPb2gtNGNRWUplU0ZpWDlscW12dXBlaExCQ2pDOXRBSHlIcHh2cFFyUlo2UVZBbzRyYmUzLWczUG9nMjVyQlZTLW1ySU51dVd2VG9KTTI0RzBDb2ZUa08xOXdtNzdLd1ZxelE4VlpnOXZBclc3Q2JnWkFXUHowTktkNG9ITzlzOXRtUExQWjJOY2tYemdRV2U3dWVNNzJZ?oc=5",
-      "category": "能源与效率",
-      "date": "2026-12-29T08:23:10+00:00",
-      "image": "assets/energy.svg",
-      "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
-      "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
       "title": "Redlist - Industrial Maintenance Software",
       "summary": "Redlist - Industrial Maintenance Software yespress.io",
       "source": "yespress.io",
@@ -189,15 +274,15 @@
       }
     },
     {
-      "title": "Top 10 Best Startups In Surat In 2027",
-      "summary": "Top 10 Best Startups In Surat In 2027 Inventiva",
-      "source": "Inventiva",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nQXRCZVhYUlViWVlZTE1oem1nT2tpa2Rza1BQUlZfWkhReXFhNVZBVl9oVEs2M2FzRmUxRjdOQXZuQURfTkpfRnFlOWp1cEdtcWFKbWE4ZFNVYlFPMXl1SEZDUlk5QmpBelRzV1VrSkpNaDVKT1N5Vk1Lc1JHQQ?oc=5",
-      "category": "创业信号",
-      "date": "2026-12-29T03:12:57+00:00",
-      "image": "assets/startup.svg",
-      "opportunity": "关注其首批客户、收费模式及部署成本，而不只看融资新闻。",
-      "image_alt": "新闻来源图片或创业信号类别备用插画（非新闻现场照片）",
+      "title": "The Yellow Nest, six companies to lead the energy transition",
+      "summary": "The Yellow Nest, six companies to lead the energy transition The New Barcelona Post",
+      "source": "The New Barcelona Post",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV0lvMktvY2pROXN4eS1DUXdKT0VDc05kTmsyUEtfWk90b2RzTnZ3VzloaW93dW5BbHJtZjZDY2NZLXozZkM2WGZ0VFBfZjcwNHhHRHZkZEdKN1ZfNllKcHhaYktyMkhYYXNBQUltNnJkb2Jmczd2TXc1SU11bXBKZzJBbXg1R25KR1FocGlwb2p3a09ZMFdv?oc=5",
+      "category": "能源与效率",
+      "date": "2026-12-29T04:30:00+00:00",
+      "image": "assets/energy.svg",
+      "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
+      "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
       "analysis": {
         "pain": "根据原文核实客户实际痛点，需进一步访谈",
         "entry": "从可量化的单场景试点切入，验证需求",
@@ -223,6 +308,23 @@
       }
     },
     {
+      "title": "Top 10 Water Meters Manufacturers and Suppliers: 2026 Comparison Guide",
+      "summary": "Top 10 Water Meters Manufacturers and Suppliers: 2026 Comparison Guide Thomasnet",
+      "source": "Thomasnet",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObUtIeENZRUlnV2pwbkZRYm01bnc2N1U4R2k2VVlvMEdDQ0g2OEhpOUZHc1pzWnhEcWNYam4yV2wwcTdRZTBfS0gzS01xdlI4bGxTUlk1ZXoydnB5bDlKdUVyeEdNS2k3UHhlMDFNM3FRXzhVWW1XNFJTN0dHWUplT0I2bDBWekgwcDRINVlJOGllSHpWT01HOA?oc=5",
+      "category": "能源与效率",
+      "date": "2026-12-28T19:41:25+00:00",
+      "image": "assets/energy.svg",
+      "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
+      "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
       "title": "Can industrial AI help Germany compete with the US and China?",
       "summary": "Can industrial AI help Germany compete with the US and China? DW.com",
       "source": "DW.com",
@@ -232,6 +334,40 @@
       "image": "assets/ai.svg",
       "opportunity": "可从有明确 ROI 的单点 AI 工作流试点切入。",
       "image_alt": "新闻来源图片或工业 AI类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "What to Expect From Hannover Messe 2027?",
+      "summary": "What to Expect From Hannover Messe 2027? DirectIndustry e-Magazine",
+      "source": "DirectIndustry e-Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdkxJU0pSUE5GYTRSRmxOY2tRVlQ3VVlwTVNIbVFzN1hCYW9GR19zTnVMeEtrelJ4c3NlLU90WTBTR3NqenRLVWkyUFBHMng1OGNSWnVnaFYwLUQ5YVRoenZ3eFdZRnU5aDgxajhPU2VMdFc0Q0loby1Hb0QyNXFrdkV6VG5Cc3BiTGdB?oc=5",
+      "category": "工业 AI",
+      "date": "2026-12-28T08:15:37+00:00",
+      "image": "assets/ai.svg",
+      "opportunity": "可从有明确 ROI 的单点 AI 工作流试点切入。",
+      "image_alt": "新闻来源图片或工业 AI类别备用插画（非新闻现场照片）",
+      "analysis": {
+        "pain": "根据原文核实客户实际痛点，需进一步访谈",
+        "entry": "从可量化的单场景试点切入，验证需求",
+        "money": "可探索项目实施费与持续服务费，尚未验证",
+        "difficulty": "待调研现场数据接入、业务责任及部署成本"
+      }
+    },
+    {
+      "title": "💻 Cleveland IT Jobs With Multiple Six-Figure Opportunities",
+      "summary": "💻 Cleveland IT Jobs With Multiple Six-Figure Opportunities NewsBreak: Local News & Alerts",
+      "source": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdEQ5SDhZcGk5MHdzWDlTMlFVekthd25GYk1GLU9zT25FWmY0QTNfdEVmaVk2QkRaRUdSVTE1aHZJbkl1VlF0Q0JvNEhxQnJid2NJaGFnM3NWVW5ZLUFmSmpnVy1JSGVBd1d2cHhvMUFuR2tURi1zQ1pBV3JYNU8xSWx0blhzV2t1b0kzN1JZazVpcUhYbjAyWFRlcEpXM3lHdzV4WVJGVk9mZmNzRzlpOU5vSWpsNm9Qc0NOQ0xnbkhINGRCUmVYTTZEVQ?oc=5",
+      "category": "数据与软件",
+      "date": "2026-12-28T03:18:23+00:00",
+      "image": "assets/data.svg",
+      "opportunity": "可验证工厂数据连接、自动报表和系统间集成需求。",
+      "image_alt": "新闻来源图片或数据与软件类别备用插画（非新闻现场照片）",
       "analysis": {
         "pain": "根据原文核实客户实际痛点，需进一步访谈",
         "entry": "从可量化的单场景试点切入，验证需求",
@@ -266,142 +402,6 @@
       "image": "assets/robot.svg",
       "opportunity": "可探索软件集成、视觉检测或维护服务，而非自研机器人。",
       "image_alt": "新闻来源图片或机器人类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "Indian Factories Add 10,500 Robots as AI Targets 2027",
-      "summary": "Indian Factories Add 10,500 Robots as AI Targets 2027 shattered.io",
-      "source": "shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLWpvMmo5RHBjNWJPR1d2OVZSdGJsbUc3ZTdQVW56RUZubFV0dlZKdWQ3VFo5OUV6WjRxOFoxcFNLWTlqQzVGOU5WaWNWZXBxeVcxMG8zRkFaeC1MbWJsYzNXTWMyZGQwcUNkRy1tTFFoRElZX2lxN2lKenRPeGNweGFlb0FsNWJCM1A1RzlVUms?oc=5",
-      "category": "机器人",
-      "date": "2026-12-27T04:48:44+00:00",
-      "image": "assets/robot.svg",
-      "opportunity": "可探索软件集成、视觉检测或维护服务，而非自研机器人。",
-      "image_alt": "新闻来源图片或机器人类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "AI in action: The powerful ways it's reshaping factory operations",
-      "summary": "AI in action: The powerful ways it's reshaping factory operations Electronics360",
-      "source": "Electronics360",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZU1pXzV4ak53UGhjZ1prMnREbnY3Q00xdmpESjUzTWFSU2JJSk1YWXNNRmIxVXFBTExwQ2s0UGJNU29rVldPLXl5aVFIUHFsRDVqcWxiaVpMMHFqeHU2VVpDeG9qelpTSjJrWU9hQlBTZjVnWS1xR1hSUEFqYzROTUl2UDZLTngzWlhRaE9ZNlpyVDdxbTBMdmFiejdiLXhtUzdndmoySXJvU2lCQmpGYWFlTEhkNk0?oc=5",
-      "category": "设备监测",
-      "date": "2026-12-26T12:00:00+00:00",
-      "image": "assets/monitor.svg",
-      "opportunity": "可从有明确 ROI 的单点 AI 工作流试点切入。",
-      "image_alt": "新闻来源图片或设备监测类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "Manufacturing SaaS - 2026 Market & Investments Trends",
-      "summary": "Manufacturing SaaS - 2026 Market & Investments Trends Tracxn",
-      "source": "Tracxn",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcXpPaTJXQllWb3NyUmlObXlFX3VuUHZka240WVl0elpkZU9BRFdmSkJ6a0dXUXFKUzZTM1FFbDktVXdWb09NWmV5dU9sQnJlZmZ4am1WUDF0RndIYlZwaFVkenZwLUdlVng2eUxCRzI1S1huVERjNldBZlhWZ2RhQlE0TWlqeGRFNURNajhsMVdlOGduLUFJMA?oc=5",
-      "category": "创业信号",
-      "date": "2026-12-24T21:57:54+00:00",
-      "image": "assets/startup.svg",
-      "opportunity": "关注其首批客户、收费模式及部署成本，而不只看融资新闻。",
-      "image_alt": "新闻来源图片或创业信号类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "China’s humanoid robot makers pivot from entertainment to manufacturing",
-      "summary": "China’s humanoid robot makers pivot from entertainment to manufacturing South China Morning Post",
-      "source": "South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNkF2WWV6Sm1JY0FkY3RtcXZPS3FsZ3dwX2xMd3FDb2didUdHZjdZWnFGb21wcFRsaElHV0JrRTBWbFRic1FQM25weVpCcUdzWWxRNGFGd21aZ1hPb2NGLVlfYXBvc0M0Rmo5dmFZclJEVW9mbnBsUTctZXVRNHdhQjZxYlhFZjc5OFFpdFlCXzVmZmNTaWdsb1doa3dDbTM2ZUxPM3gtZWxYdy1oOF9yQzh3WXhvaDF6NGdVeHFnYzdibEYtXzBidUcwcVM1ZlFLWHZxT9IB1AFBVV95cUxQTllCOW05V0dtVTdtSW5idkdLX3Jsd2wxLXd4U3dKQzdPbVFuOUtab0NOd256QUdTd29UMXRwaXBDV0pLSnRfdzM0a0VnT0JwTDZQVEJZRi1MYkZSQ29EdDhHUzBqaWItTmY5NVVLTzJqSkRWRXBYVzJxQzM2R2JNX0s5RGxIRnduNnlhTjQ3WnY0STJWSHdWZVpVQXFfWVB6VWdMLUREeVd1TTE4ZjcyUDRzb3ZLbW5PTnZYN3BKTmJDOXc4bkFyWERMMU01dml3Yy1NYQ?oc=5",
-      "category": "机器人",
-      "date": "2026-12-24T13:00:08+00:00",
-      "image": "assets/robot.svg",
-      "opportunity": "可探索软件集成、视觉检测或维护服务，而非自研机器人。",
-      "image_alt": "新闻来源图片或机器人类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "Water-Heating Savings Start with the Right Partnership (Conclusion)",
-      "summary": "Water-Heating Savings Start with the Right Partnership (Conclusion) American Laundry News",
-      "source": "American Laundry News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUllSTUpBbVFCMkRMUGQxZXhsZWlZdDFqNEtSdkZEZlZkME1DQUFUMWJfM0FsY3ZTSVpCX0d3bDl4Y19yeVhXQmx2NkVGdUlBUm1ZYTB0WUNNNjBJdmJGdzZPNTJrc3ByZ09YbE1NR3VuTUpPNDA5bUtJU3lBLWJ4cDNnS242QlJ1aXNwSDRhTjRYdTBWZFZWSklvd0RHQQ?oc=5",
-      "category": "能源与效率",
-      "date": "2026-12-24T12:05:02+00:00",
-      "image": "assets/energy.svg",
-      "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
-      "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "UISEE Files for Hong Kong IPO: Redefining Robotics Beyond Humanoid Designs",
-      "summary": "UISEE Files for Hong Kong IPO: Redefining Robotics Beyond Humanoid Designs 36Kr",
-      "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3eEo5S09pTlVPdFlWcTZHMUN0alhVUjAzbHlINzQ3Mmg4WEwwVGFUZVJfMmdLaXFjQlhpdlpEMnRJamlsc19pczBtcURDQWlIYkhN?oc=5",
-      "category": "机器人",
-      "date": "2026-12-24T11:22:43+00:00",
-      "image": "assets/robot.svg",
-      "opportunity": "可探索软件集成、视觉检测或维护服务，而非自研机器人。",
-      "image_alt": "新闻来源图片或机器人类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "Condition Monitoring Prevents Six Hours Of Downtime And Saves 288,000 Bottles",
-      "summary": "Condition Monitoring Prevents Six Hours Of Downtime And Saves 288,000 Bottles Mena FN",
-      "source": "Mena FN",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQazNMUER5clNva01IZGNGV2VMc1B5amRqNUdyM1l4TGRSeEFEZ1VrVFQybFYyR25EanprTE8xV1VVeE5BUWZkMGtUaTlURWdMYWpNeXdZb210eTJ2NHJVZ0dFU1I2d19TTlZsR1RHNDFKNk1lRHRPSkhJdHlCVVBGUVNZMHU5azdrUWFVZWJ4U0lneElTVnh1VlduX3FfaTNsSW9ubGV3bUk3UQ?oc=5",
-      "category": "设备监测",
-      "date": "2026-12-24T09:51:39+00:00",
-      "image": "assets/monitor.svg",
-      "opportunity": "可探索单类设备的异常预警、维护工单和月费服务。",
-      "image_alt": "新闻来源图片或设备监测类别备用插画（非新闻现场照片）",
-      "analysis": {
-        "pain": "根据原文核实客户实际痛点，需进一步访谈",
-        "entry": "从可量化的单场景试点切入，验证需求",
-        "money": "可探索项目实施费与持续服务费，尚未验证",
-        "difficulty": "待调研现场数据接入、业务责任及部署成本"
-      }
-    },
-    {
-      "title": "The hidden energy footprint of manufacturing: Why operational efficiency matters for India's net-zero goals",
-      "summary": "The hidden energy footprint of manufacturing: Why operational efficiency matters for India's net-zero goals pv magazine India",
-      "source": "pv magazine India",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRWtpS19wcEo1RHV4RVBNMzc3d3I0OGFnb0RVZFB3OV9JVmttSUVpd1lSUkt5M0F6SlBUS1hhZGpKWktCNFFHc3Y2NjFfUzJWblExSUZjYlJFM1h1ZXZpa2VrWVpYZnl5bGVSY1VhRFdaSy0yQ2J5amd1SXcwb1ZRRThNNWpvN21jRDhjdVhMMkQxeFYxakxIeHJOS1drdVhWSGFaOXA2dWZ4SElMVngtLXhHeUdkM3NrbnIyQmh2WGxfcDlGVVU0aFRaRF9Eb2dyamgzTkNGNEZLemo5VWpXOEk5TXJ2QQ?oc=5",
-      "category": "能源与效率",
-      "date": "2026-12-24T09:37:49+00:00",
-      "image": "assets/energy.svg",
-      "opportunity": "可从能耗可视化与异常分析切入，验证节能收益。",
-      "image_alt": "新闻来源图片或能源与效率类别备用插画（非新闻现场照片）",
       "analysis": {
         "pain": "根据原文核实客户实际痛点，需进一步访谈",
         "entry": "从可量化的单场景试点切入，验证需求",
